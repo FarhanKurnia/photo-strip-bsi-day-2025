@@ -1,0 +1,34 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSI Photo Booth Strip</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nico+Moji&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="assets/css/style.css"> 
+</head>
+
+<body>
+    <div class="container">
+        <h1><img src="assets/img/header.png" alt="header"></h1>
+        <div id="cameraArea">
+            <video id="videoElement" autoplay muted></video> 
+            <div id="videoOverlay"></div> 
+            
+            <div id="flash-effect"></div> 
+            
+            <div id="timerDisplay"></div> 
+        </div>
+        
+        <canvas id="finalCanvas" width="800" height="2200"></canvas>
+        
+        <div class="action-buttons">
+            <button id="snapButton" class="btn primary">Take (0/3)</button>
+            
+            <button id="downloadBtn" class="btn accent" disabled>Download</button>
+        </div>
+    </div>
+    
+    <script src="assets/js/script.js"></script>
+</body>
