@@ -6,7 +6,7 @@ const downloadBtn = document.getElementById('downloadBtn');
 const timerDisplay = document.getElementById('timerDisplay'); 
 const flashEffect = document.getElementById('flash-effect'); // Pastikan ID ini ada di HTML
 
-const FRAME_URL = 'assets/img/photo-strip.webp'; 
+const FRAME_URL = 'assets/img/photo-strip-2.webp'; 
 const MAX_PHOTOS = 3;
 const COUNTDOWN_SECONDS = 3; 
 let photoBuffer = [];
